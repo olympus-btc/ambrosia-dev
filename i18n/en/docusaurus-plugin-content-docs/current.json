@@ -1,6 +1,6 @@
 {
   "version.label": {
-    "message": "v0.7.1-beta 🚧",
+    "message": "v0.8.0 🚧",
     "description": "The label for version current"
   },
   "sidebar.apiSidebar.category.Authentication": {
