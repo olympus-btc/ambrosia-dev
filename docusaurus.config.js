@@ -68,20 +68,6 @@ const config = {
         docs: {
           sidebarPath: "./sidebars.js",
           editUrl: "https://github.com/olympus-btc/ambrosia-dev/tree/main/docs",
-          lastVersion: "0.7.1-beta",
-          versions: {
-            current: {
-              label: "v0.8.0 🚧",
-              path: "next",
-              banner: "unreleased",
-            },
-            "0.7.1-beta": {
-              label: "v0.7.1-beta",
-            },
-            "0.5.1-alpha": {
-              label: "v0.5.1-alpha",
-            },
-          },
         },
         blog: {
           showReadingTime: true,
@@ -176,11 +162,6 @@ const config = {
           },
           { to: "/blog", label: "Blog", position: "left" },
           { to: "/team", label: "Equipo", position: "left" },
-          {
-            type: "docsVersionDropdown",
-            position: "right",
-            dropdownActiveClassDisabled: true,
-          },
           { type: "localeDropdown", position: "right" },
           {
             href: "https://github.com/olympus-btc/ambrosia",
