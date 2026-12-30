@@ -1,8 +1,4 @@
 {
-  "version.label": {
-    "message": "v0.8.0 🚧",
-    "description": "The label for version current"
-  },
   "sidebar.apiSidebar.category.Authentication": {
     "message": "Authentication",
     "description": "The label for category 'Authentication' in sidebar 'apiSidebar'"
@@ -60,7 +56,7 @@
     "description": "The generated-index page title for category 'Referencia de la API' in sidebar 'apiSidebar'"
   },
   "sidebar.apiSidebar.category.Referencia de la API.link.generated-index.description": {
-    "message": "Detailed technical documentation of all Ambrosia POS API endpoints and modules.",
+    "message": "Detailed technical documentation of all Ambrosia POS API endpoints and modules. It describes version v0.7.1-beta.",
     "description": "The generated-index page description for category 'Referencia de la API' in sidebar 'apiSidebar'"
   },
   "sidebar.apiSidebar.category.Store": {

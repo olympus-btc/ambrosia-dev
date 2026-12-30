@@ -84,12 +84,18 @@ The site supports Spanish (`es`, the default/authored locale) and English (`en`)
 
 ## Versioning
 
-Docs are versioned using Docusaurus's native versioning:
+The site publishes a single version of the docs. `docs/` and its English mirror describe the latest released version of [Ambrosia](https://github.com/olympus-btc/ambrosia), and the site serves them at `/docs/`. Docusaurus versioning is not used, so don't run `docs:version`.
 
-- `docs/` (labeled "Next 🚧") is where in-progress documentation for the upcoming release is written.
-- `versioned_docs/version-X.Y.Z/` holds frozen documentation for a released product version — only edit these to backport a fix, not to add new content.
+When Ambrosia publishes a new release:
 
-When cutting a new version, use `npm run docusaurus docs:version <version>` and update `lastVersion` in `docusaurus.config.js`.
+1. Compare the new release tag with the previous one and update `docs/` and `i18n/en/docusaurus-plugin-content-docs/current/` to match the new tag.
+2. Check the API pages against the tag with `python3 scripts/check_api_coverage.py <path-to-ambrosia> --docs docs/API`. Run the same check with `--docs i18n/en/docusaurus-plugin-content-docs/current/API`.
+3. Update the documented version in three places:
+   - the API reference description in `sidebars.js`;
+   - the same description in `i18n/en/docusaurus-plugin-content-docs/current.json`;
+   - the `homepage.hero.eyebrow` label, in `src/components/HomepageHero/index.js` and `i18n/en/code.json`.
+
+The site is deployed when the changes reach `main`.
 
 ## Commit Message Format
 
